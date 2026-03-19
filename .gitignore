@@ -1,0 +1,19 @@
+# OpenClaw local state / caches
+.openclaw/
+.openclaw-state/
+.clawhub/
+
+# Personal/local memory
+memory/
+MEMORY.md
+USER.md
+IDENTITY.md
+BOOTSTRAP.md
+HEARTBEAT.md
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor noise
+.DS_Store
